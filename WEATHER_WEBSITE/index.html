@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Global Weather Prediction</title>
+
+  
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Weather Prediction Dashboard</h1>
+  <p class="subtitle">
+    Click anywhere on the map to view real-time weather conditions
+  </p>
+
+  <div class="container">
+    <div id="map"></div>
+    <div class="weather-card">
+      <h2>Weather Details</h2>
+
+      <p>
+        <span class="label">Location</span>
+        <span class="value" id="location">--</span>
+      </p>
+
+      <p>
+        <span class="label">Temperature</span>
+        <span class="value" id="temp">-- °C</span>
+      </p>
+
+      <p>
+        <span class="label">Rainfall</span>
+        <span class="value" id="rain">--</span>
+      </p>
+
+      <p>
+        <span class="label">Date & Time</span>
+        <span class="value" id="date">--</span>
+      </p>
+
+      <div class="footer-note">
+        Data updates dynamically based on selected location
+      </div>
+    </div>
+
+  </div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
